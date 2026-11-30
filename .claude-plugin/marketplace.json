@@ -1,0 +1,24 @@
+{
+  "name": "project-scaffolder-marketplace",
+  "owner": {
+    "name": "Agent1",
+    "url": "https://agent1.it"
+  },
+  "description": "Project Scaffolder: a phase-gated, multi-agent development flow for Claude Code.",
+  "allowCrossMarketplaceDependenciesOn": ["interfaces", "garden-skills"],
+  "plugins": [
+    {
+      "name": "project-scaffolder",
+      "description": "Five sequential phases with hard gates (brainstorm, foundation, design, build, release), eight specialist agents with fixed models, a second-brain wiki, a secrets folder that never leaves the machine, design-system-first artboards with anti-slop and accessibility critique, a bug hunt after every task, and release, improvement and research loops.",
+      "source": "./",
+      "author": {
+        "name": "Agent1",
+        "url": "https://agent1.it"
+      },
+      "dependencies": [
+        { "name": "interfaces", "marketplace": "interfaces" },
+        { "name": "web-design-skills", "marketplace": "garden-skills" }
+      ]
+    }
+  ]
+}
